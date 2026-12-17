@@ -65,6 +65,9 @@
     clear(this);
     return nativeAbort.apply(this, arguments);
   };
-  window.__cubPrerollFilterV2 = true;
+  window.__cubPrerollFilterV2 = true;  
+  if (window.Lampa && window.Lampa.Noty &&
+      typeof window.Lampa.Noty.show === 'function') {
+    window.Lampa.Noty.show('Фильтр CUB загружен');
+  }
 }());
-
